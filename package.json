@@ -1,0 +1,27 @@
+{
+  "name": "car-crud-frontend",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@nuxt/ui": "latest",
+    "@pinia/nuxt": "latest",
+    "@vee-validate/zod": "latest",
+    "nuxt": "latest",
+    "pinia": "latest",
+    "vee-validate": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "latest",
+    "sass": "latest",
+    "typescript": "latest",
+    "vue-tsc": "latest"
+  }
+}
